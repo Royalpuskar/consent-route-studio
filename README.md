@@ -22,3 +22,7 @@ Independent project concept for the [Open Agentic Web Challenge](https://cogniza
 Status: proposal only. No agent conformance, deployment, registration or submission claimed. AI-assisted planning.
 
 Copyright 2026 Royalpuskar.
+
+## Devpost submission requirements
+
+[Real implementation and submission gate](DEVPOST_READINESS.md). The repository is still a design-only proposal. A conforming browser runtime, deployment, actual entrant work, a public YouTube video and screenshots are outstanding.
