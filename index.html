@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Consent Route Studio — synthetic local prototype</title>
+<style>
+:root{font-family:system-ui,sans-serif;background:#0b1524;color:#edf4ff;color-scheme:dark}
+*{box-sizing:border-box}body{max-width:850px;margin:auto;padding:2.5rem 1rem;line-height:1.6}
+main,header{background:#102036;border:1px solid #385171;border-radius:16px;padding:1.5rem;margin-bottom:1rem}
+h1{margin:0 0 .2rem}p,small{color:#b9cbe3}label,button{display:block;margin:.6rem 0}
+select,button{font:inherit;padding:.65rem 1rem;border-radius:9px;border:1px solid #779cc2}
+button{background:#216db3;color:white;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #77ddff}
+fieldset{border:1px solid #52759a;border-radius:10px;margin:1rem 0}fieldset label{display:flex;gap:.5rem}
+#status{background:#182e48;padding:.8rem;border-radius:8px;min-height:3em}
+li{margin:.5rem 0}.note{color:#ffe0a3}
+</style></head><body>
+<header><h1>Consent Route Studio</h1><p>Explore data-sharing decisions with fictional local resources.</p>
+<p class="note">Prototype only — not a deployed agentic web network, real referral service, or proof of specification conformance.</p></header>
+<main>
+<label for="category">Fictional resource category</label><select id="category"><option value="food">Food</option><option value="learning">Learning</option><option value="shelter">Shelter</option></select>
+<fieldset><legend>Fields you authorize to share locally</legend>
+<label><input type="checkbox" id="language-field"> Language preference</label>
+<label><input type="checkbox" id="accessible-field"> Accessibility preference</label>
+</fieldset>
+<button id="grant" type="button">Grant access for five minutes</button>
+<button id="lookup" type="button">Query fictional resources</button>
+<button id="revoke" type="button">Revoke consent</button>
+<p role="status" aria-live="polite" id="status">No consent granted. Routing denied by default.</p>
+<h2>Local example results</h2><ul id="results"></ul>
+</main><footer><small>Synthetic demonstration. No user accounts, third-party requests, data retention, or real agent interoperability. Do not enter personal information.</small></footer>
+<script type="module" src="./src/app.mjs"></script></body></html>
